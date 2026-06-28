@@ -11,7 +11,7 @@ const accessCookieOptions = {
   maxAge: Number(process.env.JWT_ACCESS_COOKIE_MS || 24 * 60 * 60 * 1000),
   path: "/",
 };
-
+console.log("sendOtp API called");
 export const sendOtpController = async (req: Request, res: Response) => {
   try {
     const validation = sendOtpSchema.safeParse(req.body);

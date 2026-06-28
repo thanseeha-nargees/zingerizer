@@ -21,6 +21,11 @@ const userSchema = new mongoose_1.Schema({
         default: 'user',
         enum: ['user', 'admin']
     },
+    phoneNumber: {
+        type: String,
+        trim: true,
+        default: ""
+    },
     profileImage: {
         type: String,
         default: ""

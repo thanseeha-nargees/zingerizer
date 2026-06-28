@@ -39,8 +39,8 @@ export const sendLoginOtp = async (email: string) => {
     otpHash: hashOtp(normalizedEmail, otp),
     expiresAt,
   });
-
-  await sendOtpEmail(normalizedEmail, otp);
+// ;
+  await sendOtpEmail(normalizedEmail, otp)
 
   return {
     message: "OTP sent to your email.",

@@ -20,6 +20,11 @@ const userSchema = new Schema<IUser>({
         default: 'user',
         enum: ['user', 'admin']
     },
+    phoneNumber: {
+        type: String,
+        trim: true,
+        default: ""
+    },
     profileImage: {
         type: String,
         default: ""
